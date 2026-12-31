@@ -1,14 +1,6 @@
 name: Docs
 
-on:
-  push:
-    branches:
-      - master
-      - v4-dev
-  pull_request:
-    branches:
-      - "**"
-
+on: workflow_dispatch
 env:
   FORCE_COLOR: 2
   NODE: 14.x
